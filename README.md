@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🎓 I'm a PhD student at Johns Hopkins University, where I research speech and audio generation with AI.
+
+🏠 Learn more about my research and projects on my [homepage](https://wanghelin1997.github.io/helinwang).
+
+🎮 Try live demos of our latest models on [OpenSound Spaces](https://huggingface.co/OpenSound/spaces).
+
+[![WangHelin1997's GitHub stats](https://github-readme-stats.vercel.app/api?username=WangHelin1997&count_private=true&show_icons=true&theme=Gradient&include_all_commits=true&hide_title=false)
+](https://github.com/WangHelin1997)
+
+[![Top Langs for WangHelin1997](https://github-readme-stats.vercel.app/api/top-langs/?username=WangHelin1997&layout=compact&theme=Gradient)](https://github.com/WangHelin1997)
+
+![](https://komarev.com/ghpvc/?username=WangHelin1997)
