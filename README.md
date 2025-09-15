@@ -24,6 +24,4 @@ Here are some ideas to get you started:
 [![WangHelin1997's GitHub stats](https://github-readme-stats.vercel.app/api?username=WangHelin1997&count_private=true&show_icons=true&theme=Gradient&include_all_commits=true&hide_title=false)
 ](https://github.com/WangHelin1997)
 
-[![Top Langs for WangHelin1997](https://github-readme-stats.vercel.app/api/top-langs/?username=WangHelin1997&layout=compact&theme=Gradient)](https://github.com/WangHelin1997)
-
 ![](https://komarev.com/ghpvc/?username=WangHelin1997)
